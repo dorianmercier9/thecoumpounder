@@ -1,1 +1,163 @@
-{}
+{
+  "AMZN": {
+    "name": "Amazon",
+    "indicateur": "EV/EBITDA",
+    "multiple_actuel": 16.018,
+    "moyenne_historique": 20.28,
+    "n_exercices_historique": 4,
+    "prix_actuel": 255.0606,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 18.25,
+        "prix_implique": 290.6
+      },
+      "tres_interessant": {
+        "multiple_cible": 16.22,
+        "prix_implique": 258.28
+      },
+      "exceptionnel": {
+        "multiple_cible": 14.2,
+        "prix_implique": 226.11
+      }
+    },
+    "position_actuelle": "dans la zone TI"
+  },
+  "GOOGL": {
+    "name": "Google",
+    "indicateur": "P/E (non ajusté de la trésorerie ici)",
+    "multiple_actuel": 15.099478,
+    "moyenne_historique": 21.37,
+    "n_exercices_historique": 4,
+    "prix_actuel": 289.155,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 19.23,
+        "prix_implique": 368.25
+      },
+      "tres_interessant": {
+        "multiple_cible": 17.1,
+        "prix_implique": 327.46
+      },
+      "exceptionnel": {
+        "multiple_cible": 14.96,
+        "prix_implique": 286.48
+      }
+    },
+    "position_actuelle": "dans la zone TI"
+  },
+  "NVDA": {
+    "name": "Nvidia",
+    "indicateur": "EV/ventes",
+    "multiple_actuel": 9.084,
+    "moyenne_historique": 18.67,
+    "n_exercices_historique": 4,
+    "prix_actuel": 129.67,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 16.8,
+        "prix_implique": 239.81
+      },
+      "tres_interessant": {
+        "multiple_cible": 14.94,
+        "prix_implique": 213.26
+      },
+      "exceptionnel": {
+        "multiple_cible": 13.07,
+        "prix_implique": 186.57
+      }
+    },
+    "position_actuelle": "dans ou sous la zone E"
+  },
+  "IBKR": {
+    "name": "Interactive Brokers",
+    "indicateur": "P/E (non normalisé sur cycle ici)",
+    "multiple_actuel": 29.009542,
+    "moyenne_historique": 19.22,
+    "n_exercices_historique": 4,
+    "prix_actuel": 76.005,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 17.3,
+        "prix_implique": 45.33
+      },
+      "tres_interessant": {
+        "multiple_cible": 15.38,
+        "prix_implique": 40.3
+      },
+      "exceptionnel": {
+        "multiple_cible": 13.45,
+        "prix_implique": 35.24
+      }
+    },
+    "position_actuelle": "au-dessus de la zone I"
+  },
+  "MA": {
+    "name": "Mastercard",
+    "indicateur": "P/E",
+    "multiple_actuel": 35.367607,
+    "moyenne_historique": 33.21,
+    "n_exercices_historique": 4,
+    "prix_actuel": 675.875,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 29.89,
+        "prix_implique": 571.2
+      },
+      "tres_interessant": {
+        "multiple_cible": 26.57,
+        "prix_implique": 507.75
+      },
+      "exceptionnel": {
+        "multiple_cible": 23.25,
+        "prix_implique": 444.31
+      }
+    },
+    "position_actuelle": "au-dessus de la zone I"
+  },
+  "V": {
+    "name": "Visa",
+    "indicateur": "P/E",
+    "multiple_actuel": 35.243507,
+    "moyenne_historique": 32.95,
+    "n_exercices_historique": 4,
+    "prix_actuel": 434.2,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 29.66,
+        "prix_implique": 365.41
+      },
+      "tres_interessant": {
+        "multiple_cible": 26.36,
+        "prix_implique": 324.76
+      },
+      "exceptionnel": {
+        "multiple_cible": 23.07,
+        "prix_implique": 284.22
+      }
+    },
+    "position_actuelle": "au-dessus de la zone I"
+  },
+  "BRK-B": {
+    "name": "Berkshire Hathaway",
+    "indicateur": "P/B",
+    "multiple_actuel": 1.48,
+    "moyenne_historique": 1.42,
+    "n_exercices_historique": 4,
+    "prix_actuel": 575.74,
+    "zones": {
+      "interessant": {
+        "multiple_cible": 1.28,
+        "prix_implique": 497.94
+      },
+      "tres_interessant": {
+        "multiple_cible": 1.14,
+        "prix_implique": 443.48
+      },
+      "exceptionnel": {
+        "multiple_cible": 0.99,
+        "prix_implique": 385.12
+      }
+    },
+    "position_actuelle": "au-dessus de la zone I"
+  }
+}
