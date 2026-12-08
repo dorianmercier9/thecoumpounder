@@ -82,438 +82,65 @@
   },
   "AMZN": {
     "name": "Amazon",
-    "years_used": [
-      "2025-12-31",
-      "2024-12-31",
-      "2023-12-31",
-      "2022-12-31"
-    ],
-    "pe_history": {
-      "average": 35.94,
-      "n_years": 3,
-      "values": [
-        30.44,
-        34.01,
-        43.38
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 6.93,
-      "n_years": 4,
-      "values": [
-        5.75,
-        7.05,
-        6.54,
-        8.4
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_ebitda_history": {
-      "average": 20.28,
-      "n_years": 4,
-      "values": [
-        14.7,
-        16.69,
-        15.46,
-        34.25
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_sales_history": {
-      "average": 2.9,
-      "n_years": 4,
-      "values": [
-        3.39,
-        3.24,
-        2.4,
-        2.56
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.0204,
-      "n_years": 2,
-      "values": [
-        0.0163,
-        0.0244
-      ],
-      "excluded_as_outliers": [
-        0.0033
-      ]
-    }
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
+    "ev_ebitda_history": null,
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   },
   "GOOGL": {
     "name": "Google",
-    "years_used": [
-      "2025-12-31",
-      "2024-12-31",
-      "2023-12-31",
-      "2022-12-31"
-    ],
-    "pe_history": {
-      "average": 21.37,
-      "n_years": 4,
-      "values": [
-        20.07,
-        20.59,
-        20.8,
-        24.0
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 5.94,
-      "n_years": 4,
-      "values": [
-        6.39,
-        6.34,
-        5.42,
-        5.62
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_ebitda_history": {
-      "average": 15.69,
-      "n_years": 4,
-      "values": [
-        14.84,
-        15.22,
-        15.7,
-        17.0
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_sales_history": {
-      "average": 5.67,
-      "n_years": 4,
-      "values": [
-        6.66,
-        5.89,
-        5.0,
-        5.12
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.0375,
-      "n_years": 4,
-      "values": [
-        0.0276,
-        0.0353,
-        0.0453,
-        0.0417
-      ],
-      "excluded_as_outliers": []
-    }
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
+    "ev_ebitda_history": null,
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   },
   "NVDA": {
     "name": "Nvidia",
-    "years_used": [
-      "2026-01-31",
-      "2025-01-31",
-      "2024-01-31",
-      "2023-01-31"
-    ],
-    "pe_history": {
-      "average": 51.89,
-      "n_years": 4,
-      "values": [
-        33.39,
-        39.84,
-        35.93,
-        98.41
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 26.6,
-      "n_years": 4,
-      "values": [
-        25.49,
-        36.6,
-        24.88,
-        19.45
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_ebitda_history": {
-      "average": 41.22,
-      "n_years": 4,
-      "values": [
-        27.74,
-        33.72,
-        30.16,
-        73.26
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_sales_history": {
-      "average": 18.67,
-      "n_years": 4,
-      "values": [
-        18.57,
-        22.26,
-        17.62,
-        16.26
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.0198,
-      "n_years": 4,
-      "values": [
-        0.0241,
-        0.021,
-        0.0253,
-        0.0089
-      ],
-      "excluded_as_outliers": []
-    }
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
+    "ev_ebitda_history": null,
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   },
   "IBKR": {
     "name": "Interactive Brokers",
-    "years_used": [
-      "2025-12-31",
-      "2024-12-31",
-      "2023-12-31",
-      "2022-12-31"
-    ],
-    "pe_history": {
-      "average": 19.22,
-      "n_years": 4,
-      "values": [
-        26.01,
-        19.33,
-        14.37,
-        17.17
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 3.22,
-      "n_years": 4,
-      "values": [
-        4.77,
-        3.41,
-        2.41,
-        2.29
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_ebitda_history": {
-      "average": 1.35,
-      "n_years": 4,
-      "values": [
-        2.27,
-        1.37,
-        0.74,
-        1.0
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_sales_history": {
-      "average": 1.14,
-      "n_years": 4,
-      "values": [
-        2.02,
-        1.18,
-        0.63,
-        0.74
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.5822,
-      "n_years": 4,
-      "values": [
-        0.6151,
-        0.5946,
-        0.5215,
-        0.5975
-      ],
-      "excluded_as_outliers": []
-    }
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
+    "ev_ebitda_history": null,
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   },
   "MA": {
     "name": "Mastercard",
-    "years_used": [
-      "2025-12-31",
-      "2024-12-31",
-      "2023-12-31",
-      "2022-12-31"
-    ],
-    "pe_history": {
-      "average": 33.21,
-      "n_years": 4,
-      "values": [
-        33.97,
-        34.18,
-        32.21,
-        32.47
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 59.2,
-      "n_years": 4,
-      "values": [
-        65.71,
-        67.86,
-        52.04,
-        51.2
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_ebitda_history": {
-      "average": 25.5,
-      "n_years": 4,
-      "values": [
-        25.28,
-        26.78,
-        24.49,
-        25.44
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_sales_history": {
-      "average": 15.3,
-      "n_years": 4,
-      "values": [
-        15.76,
-        15.97,
-        14.65,
-        14.82
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.0312,
-      "n_years": 4,
-      "values": [
-        0.0323,
-        0.0309,
-        0.0302,
-        0.0313
-      ],
-      "excluded_as_outliers": []
-    }
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
+    "ev_ebitda_history": null,
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   },
   "V": {
     "name": "Visa",
-    "years_used": [
-      "2026-09-30",
-      "2025-09-30",
-      "2024-09-30",
-      "2023-09-30"
-    ],
-    "pe_history": {
-      "average": 32.95,
-      "n_years": 4,
-      "values": [
-        30.25,
-        37.19,
-        32.2,
-        32.15
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 17.49,
-      "n_years": 4,
-      "values": [
-        19.69,
-        19.68,
-        16.25,
-        14.34
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_ebitda_history": {
-      "average": 25.68,
-      "n_years": 4,
-      "values": [
-        23.81,
-        29.0,
-        25.19,
-        24.73
-      ],
-      "excluded_as_outliers": []
-    },
-    "ev_sales_history": {
-      "average": 17.41,
-      "n_years": 4,
-      "values": [
-        15.69,
-        18.85,
-        17.94,
-        17.13
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.0312,
-      "n_years": 4,
-      "values": [
-        0.031,
-        0.0289,
-        0.0294,
-        0.0355
-      ],
-      "excluded_as_outliers": []
-    }
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
+    "ev_ebitda_history": null,
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   },
   "BRK-B": {
     "name": "Berkshire Hathaway",
-    "years_used": [
-      "2025-12-31",
-      "2024-12-31",
-      "2023-12-31",
-      "2022-12-31"
-    ],
-    "pe_history": {
-      "average": 11.49,
-      "n_years": 3,
-      "values": [
-        16.23,
-        10.6,
-        7.65
-      ],
-      "excluded_as_outliers": []
-    },
-    "pb_history": {
-      "average": 1.42,
-      "n_years": 4,
-      "values": [
-        1.51,
-        1.45,
-        1.31,
-        1.42
-      ],
-      "excluded_as_outliers": []
-    },
+    "years_used": [],
+    "pe_history": null,
+    "pb_history": null,
     "ev_ebitda_history": null,
-    "ev_sales_history": {
-      "average": 2.59,
-      "n_years": 4,
-      "values": [
-        2.84,
-        2.4,
-        1.88,
-        3.24
-      ],
-      "excluded_as_outliers": []
-    },
-    "fcf_yield_history": {
-      "average": 0.0271,
-      "n_years": 4,
-      "values": [
-        0.023,
-        0.0123,
-        0.0405,
-        0.0325
-      ],
-      "excluded_as_outliers": []
-    }
+    "ev_sales_history": null,
+    "fcf_yield_history": null
   }
 }
