@@ -2,10 +2,10 @@
   "BNP.PA": {
     "name": "BNP Paribas",
     "indicateur": "P/E",
-    "multiple_actuel": 8.384077,
+    "multiple_actuel": 8.35608,
     "moyenne_historique": 5.23,
     "n_exercices_historique": 4,
-    "prix_actuel": 95.83,
+    "prix_actuel": 95.51,
     "zones": {
       "interessant": {
         "multiple_cible": 4.71,
@@ -25,10 +25,10 @@
   "CS.PA": {
     "name": "AXA",
     "indicateur": "P/E (P/B en indicateur croisé)",
-    "multiple_actuel": 13.132075,
+    "multiple_actuel": 13.13477,
     "moyenne_historique": 8.07,
     "n_exercices_historique": 4,
-    "prix_actuel": 48.72,
+    "prix_actuel": 48.73,
     "zones": {
       "interessant": {
         "multiple_cible": 7.26,
@@ -71,22 +71,22 @@
   "MC.PA": {
     "name": "LVMH",
     "indicateur": "P/E",
-    "multiple_actuel": 17.033667,
+    "multiple_actuel": 17.010027,
     "moyenne_historique": 23.83,
     "n_exercices_historique": 4,
-    "prix_actuel": 374.4,
+    "prix_actuel": 373.2,
     "zones": {
       "interessant": {
         "multiple_cible": 21.45,
-        "prix_implique": 471.47
+        "prix_implique": 470.61
       },
       "tres_interessant": {
         "multiple_cible": 19.06,
-        "prix_implique": 418.94
+        "prix_implique": 418.18
       },
       "exceptionnel": {
         "multiple_cible": 16.68,
-        "prix_implique": 366.63
+        "prix_implique": 365.96
       }
     },
     "position_actuelle": "dans la zone TI"
@@ -94,22 +94,22 @@
   "GOOGL": {
     "name": "Google",
     "indicateur": "P/E (non ajusté de la trésorerie ici)",
-    "multiple_actuel": 14.972582,
+    "multiple_actuel": 15.311553,
     "moyenne_historique": 21.35,
     "n_exercices_historique": 4,
-    "prix_actuel": 289.42,
+    "prix_actuel": 292.91,
     "zones": {
       "interessant": {
         "multiple_cible": 19.22,
-        "prix_implique": 371.52
+        "prix_implique": 367.68
       },
       "tres_interessant": {
         "multiple_cible": 17.08,
-        "prix_implique": 330.16
+        "prix_implique": 326.74
       },
       "exceptionnel": {
         "multiple_cible": 14.95,
-        "prix_implique": 288.98
+        "prix_implique": 285.99
       }
     },
     "position_actuelle": "dans la zone TI"
@@ -117,22 +117,22 @@
   "NVDA": {
     "name": "Nvidia",
     "indicateur": "EV/ventes",
-    "multiple_actuel": 9.235,
+    "multiple_actuel": 9.303,
     "moyenne_historique": 18.67,
     "n_exercices_historique": 4,
-    "prix_actuel": 140.81,
+    "prix_actuel": 141.83,
     "zones": {
       "interessant": {
         "multiple_cible": 16.8,
-        "prix_implique": 256.16
+        "prix_implique": 256.13
       },
       "tres_interessant": {
         "multiple_cible": 14.94,
-        "prix_implique": 227.8
+        "prix_implique": 227.77
       },
       "exceptionnel": {
         "multiple_cible": 13.07,
-        "prix_implique": 199.28
+        "prix_implique": 199.26
       }
     },
     "position_actuelle": "dans ou sous la zone E"
@@ -140,10 +140,10 @@
   "IBKR": {
     "name": "Interactive Brokers",
     "indicateur": "P/E (non normalisé sur cycle ici)",
-    "multiple_actuel": 30.875938,
+    "multiple_actuel": 31.154135,
     "moyenne_historique": 19.22,
     "n_exercices_historique": 4,
-    "prix_actuel": 82.13,
+    "prix_actuel": 82.87,
     "zones": {
       "interessant": {
         "multiple_cible": 17.3,
@@ -163,10 +163,10 @@
   "MA": {
     "name": "Mastercard",
     "indicateur": "P/E",
-    "multiple_actuel": 35.236523,
+    "multiple_actuel": 35.870747,
     "moyenne_historique": 33.21,
     "n_exercices_historique": 4,
-    "prix_actuel": 673.37,
+    "prix_actuel": 685.49,
     "zones": {
       "interessant": {
         "multiple_cible": 29.89,
@@ -186,22 +186,22 @@
   "V": {
     "name": "Visa",
     "indicateur": "P/E",
-    "multiple_actuel": 35.402412,
+    "multiple_actuel": 36.315746,
     "moyenne_historique": 32.98,
     "n_exercices_historique": 4,
-    "prix_actuel": 440.76,
+    "prix_actuel": 447.41,
     "zones": {
       "interessant": {
         "multiple_cible": 29.68,
-        "prix_implique": 369.52
+        "prix_implique": 365.66
       },
       "tres_interessant": {
         "multiple_cible": 26.38,
-        "prix_implique": 328.43
+        "prix_implique": 325.0
       },
       "exceptionnel": {
         "multiple_cible": 23.09,
-        "prix_implique": 287.47
+        "prix_implique": 284.47
       }
     },
     "position_actuelle": "au-dessus de la zone I"
@@ -212,19 +212,19 @@
     "multiple_actuel": 1.48,
     "moyenne_historique": 1.43,
     "n_exercices_historique": 4,
-    "prix_actuel": 585.42,
+    "prix_actuel": 587.84,
     "zones": {
       "interessant": {
         "multiple_cible": 1.29,
-        "prix_implique": 510.26
+        "prix_implique": 512.37
       },
       "tres_interessant": {
         "multiple_cible": 1.14,
-        "prix_implique": 450.93
+        "prix_implique": 452.8
       },
       "exceptionnel": {
         "multiple_cible": 1.0,
-        "prix_implique": 395.55
+        "prix_implique": 397.19
       }
     },
     "position_actuelle": "au-dessus de la zone I"
