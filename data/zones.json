@@ -2,10 +2,10 @@
   "BNP.PA": {
     "name": "BNP Paribas",
     "indicateur": "P/E",
-    "multiple_actuel": 8.35608,
+    "multiple_actuel": 8.429571,
     "moyenne_historique": 5.23,
     "n_exercices_historique": 4,
-    "prix_actuel": 95.51,
+    "prix_actuel": 96.35,
     "zones": {
       "interessant": {
         "multiple_cible": 4.71,
@@ -25,10 +25,10 @@
   "CS.PA": {
     "name": "AXA",
     "indicateur": "P/E (P/B en indicateur croisé)",
-    "multiple_actuel": 13.13477,
+    "multiple_actuel": 13.1805935,
     "moyenne_historique": 8.07,
     "n_exercices_historique": 4,
-    "prix_actuel": 48.73,
+    "prix_actuel": 48.9,
     "zones": {
       "interessant": {
         "multiple_cible": 7.26,
@@ -48,10 +48,10 @@
   "TTE.PA": {
     "name": "TotalEnergies",
     "indicateur": "Rendement du FCF (FCF yield)",
-    "multiple_actuel": 0.0813,
+    "multiple_actuel": 0.0804,
     "moyenne_historique": 0.1792,
     "n_exercices_historique": 4,
-    "prix_actuel": 78.89,
+    "prix_actuel": 79.73,
     "zones": {
       "interessant": {
         "rendement_cible": 0.1991,
@@ -71,10 +71,10 @@
   "MC.PA": {
     "name": "LVMH",
     "indicateur": "P/E",
-    "multiple_actuel": 17.010027,
+    "multiple_actuel": 17.078396,
     "moyenne_historique": 23.83,
     "n_exercices_historique": 4,
-    "prix_actuel": 373.2,
+    "prix_actuel": 374.7,
     "zones": {
       "interessant": {
         "multiple_cible": 21.45,
@@ -94,22 +94,22 @@
   "GOOGL": {
     "name": "Google",
     "indicateur": "P/E (non ajusté de la trésorerie ici)",
-    "multiple_actuel": 15.311553,
+    "multiple_actuel": 15.072661,
     "moyenne_historique": 21.35,
     "n_exercices_historique": 4,
-    "prix_actuel": 292.91,
+    "prix_actuel": 288.313,
     "zones": {
       "interessant": {
         "multiple_cible": 19.22,
-        "prix_implique": 367.68
+        "prix_implique": 367.64
       },
       "tres_interessant": {
         "multiple_cible": 17.08,
-        "prix_implique": 326.74
+        "prix_implique": 326.71
       },
       "exceptionnel": {
         "multiple_cible": 14.95,
-        "prix_implique": 285.99
+        "prix_implique": 285.97
       }
     },
     "position_actuelle": "dans la zone TI"
@@ -120,19 +120,19 @@
     "multiple_actuel": 9.303,
     "moyenne_historique": 18.67,
     "n_exercices_historique": 4,
-    "prix_actuel": 141.83,
+    "prix_actuel": 139.45,
     "zones": {
       "interessant": {
         "multiple_cible": 16.8,
-        "prix_implique": 256.13
+        "prix_implique": 251.83
       },
       "tres_interessant": {
         "multiple_cible": 14.94,
-        "prix_implique": 227.77
+        "prix_implique": 223.95
       },
       "exceptionnel": {
         "multiple_cible": 13.07,
-        "prix_implique": 199.26
+        "prix_implique": 195.92
       }
     },
     "position_actuelle": "dans ou sous la zone E"
@@ -140,10 +140,10 @@
   "IBKR": {
     "name": "Interactive Brokers",
     "indicateur": "P/E (non normalisé sur cycle ici)",
-    "multiple_actuel": 31.154135,
+    "multiple_actuel": 30.654135,
     "moyenne_historique": 19.22,
     "n_exercices_historique": 4,
-    "prix_actuel": 82.87,
+    "prix_actuel": 81.54,
     "zones": {
       "interessant": {
         "multiple_cible": 17.3,
@@ -163,10 +163,10 @@
   "MA": {
     "name": "Mastercard",
     "indicateur": "P/E",
-    "multiple_actuel": 35.870747,
+    "multiple_actuel": 35.774986,
     "moyenne_historique": 33.21,
     "n_exercices_historique": 4,
-    "prix_actuel": 685.49,
+    "prix_actuel": 683.66,
     "zones": {
       "interessant": {
         "multiple_cible": 29.89,
@@ -186,10 +186,10 @@
   "V": {
     "name": "Visa",
     "indicateur": "P/E",
-    "multiple_actuel": 36.315746,
+    "multiple_actuel": 36.290585,
     "moyenne_historique": 32.98,
     "n_exercices_historique": 4,
-    "prix_actuel": 447.41,
+    "prix_actuel": 447.1,
     "zones": {
       "interessant": {
         "multiple_cible": 29.68,
@@ -212,19 +212,19 @@
     "multiple_actuel": 1.48,
     "moyenne_historique": 1.43,
     "n_exercices_historique": 4,
-    "prix_actuel": 587.84,
+    "prix_actuel": 589.83,
     "zones": {
       "interessant": {
         "multiple_cible": 1.29,
-        "prix_implique": 512.37
+        "prix_implique": 514.11
       },
       "tres_interessant": {
         "multiple_cible": 1.14,
-        "prix_implique": 452.8
+        "prix_implique": 454.33
       },
       "exceptionnel": {
         "multiple_cible": 1.0,
-        "prix_implique": 397.19
+        "prix_implique": 398.53
       }
     },
     "position_actuelle": "au-dessus de la zone I"
